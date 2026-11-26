@@ -1,4 +1,6 @@
 <Solution>
   <Project Path="Dectionary/Dectionary.csproj" />
-  <Project Path="Toli setup/Toli setup.vdproj" Type="Installer" />
+  <Project Path="Toli setup/Toli setup.vdproj" Type="Installer">
+    <Build />
+  </Project>
 </Solution>

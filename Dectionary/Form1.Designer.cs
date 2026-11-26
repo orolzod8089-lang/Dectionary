@@ -53,7 +53,6 @@
             colEnglish = new DataGridViewTextBoxColumn();
             colMongolian = new DataGridViewTextBoxColumn();
             colRussian = new DataGridViewTextBoxColumn();
-            lblSavedTitle = new Label();
             statusStrip1 = new StatusStrip();
             lblStatus = new ToolStripStatusLabel();
             ((System.ComponentModel.ISupportInitialize)dgvSaved).BeginInit();
@@ -314,16 +313,6 @@
             colRussian.Name = "colRussian";
             colRussian.ReadOnly = true;
             // 
-            // lblSavedTitle
-            // 
-            lblSavedTitle.BackColor = Color.LightGreen;
-            lblSavedTitle.Location = new Point(579, 103);
-            lblSavedTitle.Name = "lblSavedTitle";
-            lblSavedTitle.Size = new Size(309, 35);
-            lblSavedTitle.TabIndex = 20;
-            lblSavedTitle.Text = "Санасан үг";
-            lblSavedTitle.TextAlign = ContentAlignment.MiddleLeft;
-            // 
             // statusStrip1
             // 
             statusStrip1.ImageScalingSize = new Size(20, 20);
@@ -348,7 +337,6 @@
             BackColor = Color.White;
             ClientSize = new Size(900, 659);
             Controls.Add(statusStrip1);
-            Controls.Add(lblSavedTitle);
             Controls.Add(dgvWords);
             Controls.Add(cmbLanguage);
             Controls.Add(btnSave);
@@ -372,6 +360,7 @@
             Name = "Form1";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Гурван хэлний толь бичиг";
+            Load += Form1_Load;
             ((System.ComponentModel.ISupportInitialize)dgvSaved).EndInit();
             ((System.ComponentModel.ISupportInitialize)dgvWords).EndInit();
             statusStrip1.ResumeLayout(false);
@@ -406,7 +395,6 @@
         private DataGridViewTextBoxColumn colEnglish;
         private DataGridViewTextBoxColumn colMongolian;
         private DataGridViewTextBoxColumn colRussian;
-        private Label lblSavedTitle;
         private StatusStrip statusStrip1;
         private ToolStripStatusLabel lblStatus;
     }

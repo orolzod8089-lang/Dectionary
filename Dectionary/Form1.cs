@@ -6,8 +6,26 @@ namespace Dectionary
 {
     public partial class Form1 : Form
     {
-        private readonly string dbPath =
-            Path.Combine(AppContext.BaseDirectory, "Dectionary.db");
+        private static string GetDatabasePath()
+        {
+            string folder = Path.Combine(
+                Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
+                "MUBIS", "Toli bichig");
+            Directory.CreateDirectory(folder);
+
+            string target = Path.Combine(folder, "Dectionary.db");
+
+            // Зөвхөн анх удаа хуулна, нэмсэн үгс дарагдахгүй
+            if (!File.Exists(target))
+            {
+                string source = Path.Combine(AppContext.BaseDirectory, "Dectionary.db");
+                File.Copy(source, target);
+                File.SetAttributes(target, FileAttributes.Normal);
+            }
+
+            return target;
+        }
+        private readonly string dbPath = GetDatabasePath();
 
         private string ConnectionString =>
             $"Data Source={dbPath}";
@@ -157,7 +175,7 @@ namespace Dectionary
 
             cmd.CommandText = @"
         SELECT
-            w.english AS Үг
+            w.english AS [Санасан үг]
         FROM saved_words s
         INNER JOIN words w ON s.word_id = w.id
         ORDER BY s.id DESC;
@@ -368,6 +386,16 @@ namespace Dectionary
             object? sender,
             ToolStripItemClickedEventArgs e)
         {
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblSavedTitle_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }
