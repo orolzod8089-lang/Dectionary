@@ -102,7 +102,7 @@ namespace Dectionary
             label4.Text = "Dectionary.db · saved_words";
         }
 
-       // // ҮГСИЙГ УНШИХ
+        // // ҮГСИЙГ УНШИХ
         private void LoadWords()
         {
             using var con = new SqliteConnection(ConnectionString);
@@ -396,6 +396,11 @@ namespace Dectionary
         private void lblSavedTitle_Click(object sender, EventArgs e)
         {
 
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            MessageBox.Show("Name:Л.Оролзод\nCode:M.SW25D032");
         }
     }
 }
