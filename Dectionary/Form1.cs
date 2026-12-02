@@ -102,7 +102,7 @@ namespace Dectionary
             label4.Text = "Dectionary.db · saved_words";
         }
 
-        // ҮГСИЙГ УНШИХ
+       // // ҮГСИЙГ УНШИХ
         private void LoadWords()
         {
             using var con = new SqliteConnection(ConnectionString);
