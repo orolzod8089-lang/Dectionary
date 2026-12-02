@@ -341,7 +341,7 @@
             button1.Name = "button1";
             button1.Size = new Size(135, 39);
             button1.TabIndex = 22;
-            button1.Text = "M.SW25D032";
+            button1.Text = "Тухай";
             button1.UseVisualStyleBackColor = true;
             button1.Click += button1_Click;
             // 
