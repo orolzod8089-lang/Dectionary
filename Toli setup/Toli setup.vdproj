@@ -15,12 +15,6 @@
     {
         "Entry"
         {
-        "MsmKey" = "8:_15E963C003B94748AE211BBEEDEB66B4"
-        "OwnerKey" = "8:_UNDEFINED"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
         "MsmKey" = "8:_293E5A894F2C49ABA86025599FC34D1E"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
@@ -119,38 +113,10 @@
                 "Architecture" = "2:0"
                 "Runtime" = "2:0"
                 }
-                "{A06ECF26-33A3-4562-8140-9B0E340D4F24}:_97C78664DE914E98A99D8614301F2818"
-                {
-                "Name" = "8:.NET Framework"
-                "Message" = "8:[VSDNETMSG]"
-                "FrameworkVersion" = "8:.NETFramework,Version=v4.7.2"
-                "AllowLaterVersions" = "11:FALSE"
-                "InstallUrl" = "8:http://go.microsoft.com/fwlink/?LinkId=863262"
-                }
             }
         }
         "File"
         {
-            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_15E963C003B94748AE211BBEEDEB66B4"
-            {
-            "SourcePath" = "8:..\\publish\\Dectionary.db"
-            "TargetName" = "8:Dectionary.db"
-            "Tag" = "8:"
-            "Folder" = "8:_B125B1CC43E84392A41032C1934D9A27"
-            "Condition" = "8:"
-            "Transitive" = "11:FALSE"
-            "Vital" = "11:TRUE"
-            "ReadOnly" = "11:FALSE"
-            "Hidden" = "11:FALSE"
-            "System" = "11:FALSE"
-            "Permanent" = "11:FALSE"
-            "SharedLegacy" = "11:FALSE"
-            "PackageAs" = "3:1"
-            "Register" = "3:1"
-            "Exclude" = "11:FALSE"
-            "IsDependency" = "11:FALSE"
-            "IsolateTo" = "8:"
-            }
             "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_293E5A894F2C49ABA86025599FC34D1E"
             {
             "SourcePath" = "8:..\\publish\\runtimes\\win-x64\\native\\e_sqlite3.dll"
@@ -261,7 +227,7 @@
         "Name" = "8:Microsoft Visual Studio"
         "ProductName" = "8:Toli bichig"
         "ProductCode" = "8:{8332B3A2-25A5-4E20-B3EA-06E29D138F05}"
-        "PackageCode" = "8:{5FC397D6-E48E-4AD4-9E06-422A06599385}"
+        "PackageCode" = "8:{C3A2ACAE-0F69-415E-A860-CAC3E868E4B2}"
         "UpgradeCode" = "8:{922F96C5-0148-4337-9058-5C6F45FB16DB}"
         "AspNetVersion" = "8:2.0.50727.0"
         "RestartWWWService" = "11:FALSE"
@@ -810,7 +776,7 @@
         {
             "{5259A561-127C-4D43-A0A1-72F10C7B3BF8}:_C3D16C97599647A08289A93AAB359DD1"
             {
-            "SourcePath" = "8:..\\Dectionary\\obj\\Release\\net9.0-windows10.0.19041.0\\apphost.exe"
+            "SourcePath" = "8:..\\Dectionary\\obj\\Release\\net9.0-windows10.0.19041.0\\win-x64\\apphost.exe"
             "TargetName" = "8:"
             "Tag" = "8:"
             "Folder" = "8:_B125B1CC43E84392A41032C1934D9A27"

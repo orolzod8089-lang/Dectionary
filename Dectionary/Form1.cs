@@ -175,7 +175,9 @@ namespace Dectionary
 
             cmd.CommandText = @"
         SELECT
-            w.english AS [Санасан үг]
+            w.english AS [Англи],
+            w.mongolian AS [Монгол],
+            w.russian AS [Орос]
         FROM saved_words s
         INNER JOIN words w ON s.word_id = w.id
         ORDER BY s.id DESC;
@@ -191,7 +193,7 @@ namespace Dectionary
             dgvSaved.AutoGenerateColumns = true;
             dgvSaved.AllowUserToAddRows = false;
             dgvSaved.ReadOnly = true;
-            dgvSaved.SelectionMode = DataGridViewSelectionMode.CellSelect;
+            dgvSaved.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
             dgvSaved.MultiSelect = false;
 
             UpdateStatus();
@@ -400,7 +402,24 @@ namespace Dectionary
 
         private void button1_Click(object sender, EventArgs e)
         {
-            MessageBox.Show("Name:Л.Оролзод\nCode:M.SW25D032");
+            MessageBox.Show(
+                "ГУРВАН ХЭЛНИЙ ТОЛЬ БИЧИГ\n" +
+                "Энэхүү програм нь англи, монгол, орос хэлний " +
+                "үгсийг хайх, нэмэх, засах, устгах болон хадгалах " +
+                "боломжтой толь бичгийн програм юм.\n\n" +
+                "Хувилбар: 1.0.0.0\n" +
+                "Оюутан: Л.Оролзод\n" +
+                "Оюутны код: M.SW25D032\n" +
+                "Copyright © 2026",
+                "Програмын тухай",
+             MessageBoxButtons.OK,
+             MessageBoxIcon.Information
+                );
+        }
+
+        private void dgvWords_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
         }
     }
 }

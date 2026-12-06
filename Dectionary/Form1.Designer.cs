@@ -143,7 +143,7 @@
             dgvSaved.RowHeadersVisible = false;
             dgvSaved.RowHeadersWidth = 51;
             dgvSaved.SelectionMode = DataGridViewSelectionMode.CellSelect;
-            dgvSaved.Size = new Size(309, 82);
+            dgvSaved.Size = new Size(309, 294);
             dgvSaved.TabIndex = 6;
             // 
             // lblEbglish
@@ -283,8 +283,9 @@
             dgvWords.RowHeadersVisible = false;
             dgvWords.RowHeadersWidth = 51;
             dgvWords.SelectionMode = DataGridViewSelectionMode.CellSelect;
-            dgvWords.Size = new Size(480, 320);
+            dgvWords.Size = new Size(539, 320);
             dgvWords.TabIndex = 19;
+            dgvWords.CellContentClick += dgvWords_CellContentClick;
             // 
             // colNumber
             // 
